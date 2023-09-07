@@ -1,8 +1,12 @@
-## Day 3 - Session 2 Library and pre-processing QC
+## Day 3
+### Session 2: Library and pre-processing QC
 
-Cow-seq raw data MultiQC report [zip](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_alignment_multiqc.html)
+Cow-seq raw data MultiQC report ([html.zip download](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_alignment_multiqc.html))
 
-[Cow-seq alignment MultiQC report](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_alignment_multiqc.html)
+Cow-seq alignment MultiQC report ([open html](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_alignment_multiqc.html))
 
-[Cow-seq Single Cell QC report](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq.SCQC_report.pdf)
+Cow-seq Single Cell QC report ([PDF download](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq.SCQC_report.pdf))
 
+### Session 3: Group work - troubleshooting data
+
+Batch-1 Single Cell QC report ([PDF](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/batch-1.SCQC_report.pdf))
