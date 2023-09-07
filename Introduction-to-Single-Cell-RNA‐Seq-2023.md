@@ -12,6 +12,8 @@ Cow-seq Single Cell QC report ([PDF](https://github.com/yuxuanlan/SCRNASeq-wet-l
 
 ### Session 3: Group work - troubleshooting data
 
+Batch-1 raw data MultiQC report([html.zip download]https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/batch-1.raw_data_multiqc.html.zip))
+
 Batch-1 alignment MultiQC report ([open html](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/batch-1.alignment_multiQC.html))
 
 Batch-1 Single Cell QC report ([PDF](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/batch-1.SCQC_report.pdf))
