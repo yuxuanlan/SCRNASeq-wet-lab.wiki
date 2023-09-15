@@ -4,7 +4,7 @@
 
 ### Session 2: Library and pre-processing QC
 
-Cow-seq raw data MultiQC report ([html.zip download](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_alignment_multiqc.html))
+Cow-seq raw data MultiQC report ([html.zip download](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_raw_data_multiqc.html.zip))
 
 Cow-seq alignment MultiQC report ([open html](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_alignment_multiqc.html))
 
