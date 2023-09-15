@@ -10,7 +10,7 @@ Cow-seq alignment MultiQC report ([open html](https://htmlpreview.github.io/?htt
 
 Cow-seq Single Cell QC report ([PDF](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq.SCQC_report.pdf))
 
-Cow-seq well CUB25DAY0A10 FastQ Screen HTML([open html](https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_CUB25DAY0A10_R1_screen.html))
+Cow-seq well CUB25DAY0A10 FastQ Screen HTML([open html](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_CUB25DAY0A10_R1_screen.html))
 
 Cow-seq well CUB25DAY0A10 FastQC HTML([open html](https://htmlpreview.github.io/?https://github.com/yuxuanlan/SCRNASeq-wet-lab/blob/main/cowseq_CUB25DAY0A10_R1_fastqc.html))
 
